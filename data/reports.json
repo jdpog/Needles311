@@ -691280,6 +691280,174 @@
     "media_url": ""
   },
   {
+    "description": "needle",
+    "requested_datetime": "2026-12-02T01:41:31Z",
+    "address": "566 Dorchester Ave, Boston, MA 02127",
+    "lat": 42.33036271,
+    "long": -71.05666369,
+    "media_url": "https://boston2-production.spotmobile.net/photos/2mtmdqxmuqqelh82t2ql84aa61bg.jpg"
+  },
+  {
+    "description": "Needles and narcan on savoy and harrison ",
+    "requested_datetime": "2026-12-02T01:35:55Z",
+    "address": "Harrison Ave & Savoy St",
+    "lat": 42.34168667,
+    "long": -71.06687217,
+    "media_url": "https://boston2-production.spotmobile.net/photos/m25bwrbkbphz4w6exoiha992gv0y.jpg"
+  },
+  {
+    "description": "Used needle in the dot lot near jFK/ UMass ",
+    "requested_datetime": "2026-12-01T19:09:20Z",
+    "address": "Carson St & Sydney St",
+    "lat": 42.32071168,
+    "long": -71.05322846,
+    "media_url": "https://boston2-production.spotmobile.net/photos/o1pyu51osm3treo2cydtkz5bhlw9.jpg"
+  },
+  {
+    "description": "intersection Reed st and E Lenox ",
+    "requested_datetime": "2026-12-02T00:01:25Z",
+    "address": "E Lenox St & Reed St",
+    "lat": 42.3343088,
+    "long": -71.07741874,
+    "media_url": "https://boston2-production.spotmobile.net/photos/pncgk4glc6ojs23gbv8jwe6yku2x.jpg"
+  },
+  {
+    "description": "intersection Reed st and E Lenox ",
+    "requested_datetime": "2026-12-01T22:57:43Z",
+    "address": "E Lenox St & Reed St",
+    "lat": 42.33389961,
+    "long": -71.07736174,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-01T17:56:02Z",
+    "address": "702 Massachusetts Ave, South End, MA 02118",
+    "lat": 42.335208,
+    "long": -71.0750205,
+    "media_url": ""
+  },
+  {
+    "description": "Needles on bank near football field",
+    "requested_datetime": "2026-12-01T16:46:17Z",
+    "address": "Fenway & Museum Rd",
+    "lat": 42.33965272,
+    "long": -71.09736001,
+    "media_url": "https://boston2-production.spotmobile.net/photos/owx4w08su6lwtg434q4gt7idrxrs.jpg"
+  },
+  {
+    "description": "Needle in tree dirt",
+    "requested_datetime": "2026-12-01T22:02:41Z",
+    "address": "33 Holyoke St, Boston, MA 02116",
+    "lat": 42.34505671,
+    "long": -71.07827298,
+    "media_url": "https://boston2-production.spotmobile.net/photos/et99ktf1lp2dj53dds7ezpvd0y91.jpg"
+  },
+  {
+    "description": "Used needles and caps on Shirley St along the fence area to the park ",
+    "requested_datetime": "2026-12-01T21:02:43Z",
+    "address": "124 Shirley St, Boston, MA 02119",
+    "lat": 42.32538,
+    "long": -71.0689185,
+    "media_url": "https://boston2-production.spotmobile.net/photos/7k5u4zbrdar672sw19r9gr48lwjq.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-01T20:52:25Z",
+    "address": "Cookson Ter & Babson St, Mattapan, MA 02126",
+    "lat": 42.272685,
+    "long": -71.0919315,
+    "media_url": ""
+  },
+  {
+    "description": "Needle in flower bed across from Prudential Parking entrance ",
+    "requested_datetime": "2026-12-01T20:19:43Z",
+    "address": "780 Boylston St, Boston, MA 02199",
+    "lat": 42.34836667,
+    "long": -71.08126111,
+    "media_url": "https://boston2-production.spotmobile.net/photos/9scq7k532pakgv7k3z9zlkacsgxv.jpg"
+  },
+  {
+    "description": "Used Needles near sign outside of Copley Place Mall near corner of intersection",
+    "requested_datetime": "2026-12-01T19:33:03Z",
+    "address": "Dartmouth St & Stuart St",
+    "lat": 42.34810964,
+    "long": -71.07658884,
+    "media_url": ""
+  },
+  {
+    "description": "Hypodermic Needle Uncapped on 1365 Washington St South End ",
+    "requested_datetime": "2026-12-01T19:18:37Z",
+    "address": "Union Park St & Washington St",
+    "lat": 42.34144486,
+    "long": -71.06964067,
+    "media_url": "https://boston2-production.spotmobile.net/photos/qk2g1w8t7jts2qo8rb9jv4ph90gr.jpg"
+  },
+  {
+    "description": "Needle found on bank behind ENC visitor center",
+    "requested_datetime": "2026-12-01T16:01:40Z",
+    "address": "125 Fenway, Boston, MA 02115",
+    "lat": 42.34156165,
+    "long": -71.09256467,
+    "media_url": "https://boston2-production.spotmobile.net/photos/3n6zqezyelorvekh7q2l1bdwz5pt.jpg"
+  },
+  {
+    "description": "Pretty sure it's a cracked syringe on the pavement in front of the santander ATM. ",
+    "requested_datetime": "2026-12-01T15:47:08Z",
+    "address": "65R Boston St, Boston, MA 02125",
+    "lat": 42.32823072,
+    "long": -71.06000382,
+    "media_url": "https://boston2-production.spotmobile.net/photos/hxd7nywxeprfe05mo6aygnkwplob.jpg"
+  },
+  {
+    "description": "There is a needle by the yellow handicap sidewalk ramp",
+    "requested_datetime": "2026-12-01T15:38:33Z",
+    "address": "Deer St & Roach St",
+    "lat": 42.31068756,
+    "long": -71.05868595,
+    "media_url": ""
+  },
+  {
+    "description": "Needles on sidewalk",
+    "requested_datetime": "2026-12-01T12:59:46Z",
+    "address": "32 Howell St, Boston, MA 02125",
+    "lat": 42.32525,
+    "long": -71.058525,
+    "media_url": "https://boston2-production.spotmobile.net/photos/q9bqeat1sdvsr1nt4gghzz2wetfq.jpg"
+  },
+  {
+    "description": "Needle at Peter Looney Park in Charlestown.  On the side of the playground closest to hockey rink. ",
+    "requested_datetime": "2026-12-01T12:10:51Z",
+    "address": "76 Washington St, Boston, MA 02129",
+    "lat": 42.37371014,
+    "long": -71.06652127,
+    "media_url": "https://boston2-production.spotmobile.net/photos/6tmkd8yi9icdyppuvzjepvw0041x.jpg"
+  },
+  {
+    "description": "Needles on the street ",
+    "requested_datetime": "2026-12-01T14:54:58Z",
+    "address": "E Lenox St & Sanford Pl",
+    "lat": 42.33469834,
+    "long": -71.07831993,
+    "media_url": ""
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-01T11:51:08Z",
+    "address": "402 Arborway, Boston, MA 02130",
+    "lat": 42.30189438,
+    "long": -71.11305068,
+    "media_url": "https://boston2-production.spotmobile.net/photos/3do5peiga5zhg17oaqnlb2jsy7aw.jpg"
+  },
+  {
+    "description": "Mass Ave and tremont",
+    "requested_datetime": "2026-12-01T01:46:08Z",
+    "address": "515 Massachusetts Ave, Boston, MA 02118",
+    "lat": 42.3390149,
+    "long": -71.08007166,
+    "media_url": "https://boston2-production.spotmobile.net/photos/u083n6mq8gjp6573x3c3sq24iwjl.jpg"
+  },
+  {
     "description": "Needle on the ground in front of bank/restaurant ",
     "requested_datetime": "2026-12-01T00:24:23Z",
     "address": "Beacon St & Sutherland Rd",
@@ -691294,14 +691462,6 @@
     "lat": 42.343749,
     "long": -71.0646615,
     "media_url": ""
-  },
-  {
-    "description": "Mass Ave and tremont",
-    "requested_datetime": "2026-12-01T01:46:08Z",
-    "address": "515 Massachusetts Ave, Boston, MA 02118",
-    "lat": 42.3390149,
-    "long": -71.08007166,
-    "media_url": "https://boston2-production.spotmobile.net/photos/u083n6mq8gjp6573x3c3sq24iwjl.jpg"
   },
   {
     "description": "2 needles near the silver line bus stop on Washington at Mass Ave",
