@@ -691280,6 +691280,174 @@
     "media_url": ""
   },
   {
+    "description": "Needle on sidewalk",
+    "requested_datetime": "2026-12-05T01:54:04Z",
+    "address": "741 Centre St, Boston, MA 02130",
+    "lat": 42.31081049,
+    "long": -71.11481773,
+    "media_url": "https://boston2-production.spotmobile.net/photos/m0b20y14ilgbzfu5vm2j81b73t71.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-05T01:50:31Z",
+    "address": "35 Fay St, South End, MA 02118",
+    "lat": 42.343092,
+    "long": -71.065224,
+    "media_url": "https://boston2-production.spotmobile.net/photos/saf4xd66s282eelv0bc1h4nrggfy.jpg"
+  },
+  {
+    "description": "Needle in Street across from 4 douglass pk",
+    "requested_datetime": "2026-12-05T00:45:53Z",
+    "address": "939-961 Tremont St, Boston, MA 02120",
+    "lat": 42.33818152,
+    "long": -71.08340207,
+    "media_url": "https://boston2-production.spotmobile.net/photos/xrlccbg9j16khp1c1amq5bzzktvp.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-04T18:15:37Z",
+    "address": "373 Northampton St, Roxbury, MA 02118",
+    "lat": 42.340617,
+    "long": -71.082846,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-04T18:08:26Z",
+    "address": "46 E Springfield St, South End, MA 02118",
+    "lat": 42.335955,
+    "long": -71.0748315,
+    "media_url": ""
+  },
+  {
+    "description": "Needle in street down Eggleston Sq",
+    "requested_datetime": "2026-12-04T17:50:48Z",
+    "address": "Walnut Park & Washington St & W Walnut Park",
+    "lat": 42.31634488,
+    "long": -71.09767176,
+    "media_url": "https://boston2-production.spotmobile.net/photos/eq0llor4bxlfdfcqr12box2f254p.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-04T16:50:46Z",
+    "address": "Congress St & North St",
+    "lat": 42.36062356,
+    "long": -71.05748757,
+    "media_url": "https://boston2-production.spotmobile.net/photos/p77qq1p3ywal8xxu3gyku9plxmgl.jpg"
+  },
+  {
+    "description": "Needle next to little free library in front of Bikes Bot Bombs",
+    "requested_datetime": "2026-12-04T16:01:26Z",
+    "address": "30 Germania St, Boston, MA 02130",
+    "lat": 42.3144399,
+    "long": -71.103991,
+    "media_url": "https://boston2-production.spotmobile.net/photos/mjq96e7a64w4t21tql9d282cmskq.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-04T15:48:25Z",
+    "address": "115 Northampton St, Roxbury, MA 02118",
+    "lat": 42.335811,
+    "long": -71.0771265,
+    "media_url": ""
+  },
+  {
+    "description": "Needle on sidewalk ",
+    "requested_datetime": "2026-12-04T15:29:41Z",
+    "address": "75 Clarendon St, Boston, MA 02116",
+    "lat": 42.34718927,
+    "long": -71.07327616,
+    "media_url": "https://boston2-production.spotmobile.net/photos/rp2lr3cv85btmivr7wcb1rori9bw.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-04T14:51:19Z",
+    "address": "468 Blue Hill Ave, Dorchester, MA 02121",
+    "lat": 42.308937,
+    "long": -71.0825895,
+    "media_url": ""
+  },
+  {
+    "description": "Address is wrong, it’s just outside Hurley school on west Springfield by grey Tesla and lamppost ",
+    "requested_datetime": "2026-12-04T14:43:29Z",
+    "address": "548 Massachusetts Ave, Boston, MA 02118",
+    "lat": 42.33865729,
+    "long": -71.07823904,
+    "media_url": "https://boston2-production.spotmobile.net/photos/mgyvfqzoq893vv6s9lkctwnmebly.jpg"
+  },
+  {
+    "description": "-- auto translated (en) --\nNeedles Newxomb Street\n-- original (fr-CH) --\nNeedles Newxomb street",
+    "requested_datetime": "2026-12-04T14:19:35Z",
+    "address": "1906 Washington St, Boston, MA 02118",
+    "lat": 42.33436977,
+    "long": -71.07898892,
+    "media_url": "https://boston2-production.spotmobile.net/photos/5kvjpnnwn377vb452f4159u7x6w7.jpg"
+  },
+  {
+    "description": "Needles",
+    "requested_datetime": "2026-12-04T14:16:38Z",
+    "address": "11 Newcomb St, Boston, MA 02118",
+    "lat": 42.33414082,
+    "long": -71.07856892,
+    "media_url": "https://boston2-production.spotmobile.net/photos/3ab4ukzvtq07pw5kwejntakvv4j1.jpg"
+  },
+  {
+    "description": "Needle pick up at business",
+    "requested_datetime": "2026-12-04T14:00:24Z",
+    "address": "12 Chesterton St, Boston, MA 02119",
+    "lat": 42.33009597,
+    "long": -71.07110287,
+    "media_url": "https://boston2-production.spotmobile.net/photos/4f0hr3qbhmrbgczi3eimrei2ikek.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-04T13:32:31Z",
+    "address": "1724-1726 Washington St, South End, MA 02118",
+    "lat": 42.336711,
+    "long": -71.076231,
+    "media_url": ""
+  },
+  {
+    "description": "Needles in staircase - across from 64 E  Brookline St ",
+    "requested_datetime": "2026-12-04T13:44:25Z",
+    "address": "73 E Brookline St, Boston, MA 02118",
+    "lat": 42.33782712,
+    "long": -71.07052211,
+    "media_url": "https://boston2-production.spotmobile.net/photos/e89vv8kj6wdslo4mwy8e98465mrj.jpg"
+  },
+  {
+    "description": "At the Chester square park even side where the fountain is",
+    "requested_datetime": "2026-12-04T13:14:10Z",
+    "address": "544P Massachusetts Ave, Boston, MA 02118",
+    "lat": 42.33838437,
+    "long": -71.07889308,
+    "media_url": "https://boston2-production.spotmobile.net/photos/qrajvvw800ie79axqeiqy12gfsgh.jpg"
+  },
+  {
+    "description": "Needles",
+    "requested_datetime": "2026-12-04T12:02:25Z",
+    "address": "76-82 W Rutland Sq, Boston, MA 02118",
+    "lat": 42.34332499,
+    "long": -71.08048126,
+    "media_url": "https://boston2-production.spotmobile.net/photos/icw9rb4gp1hz4kg5v42x9gtx93x3.jpg"
+  },
+  {
+    "description": "needles in gutter ",
+    "requested_datetime": "2026-12-04T12:07:06Z",
+    "address": "55 E Concord St, Boston, MA 02118",
+    "lat": 42.33669923,
+    "long": -71.07353657,
+    "media_url": "https://boston2-production.spotmobile.net/photos/a3kaopvfehaxn5ufdoi1wd2dxzow.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-04T11:38:37Z",
+    "address": "1710-1718 Washington St, Boston, MA 02118",
+    "lat": 42.3368455,
+    "long": -71.07606476,
+    "media_url": "https://boston2-production.spotmobile.net/photos/tqir22v8k0gejlorg8yzitgadwzl.jpg"
+  },
+  {
     "description": "E Lenox st and Reed st beside rosie's place ",
     "requested_datetime": "2026-12-03T23:44:05Z",
     "address": "E Lenox St & Harrison Ave",
