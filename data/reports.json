@@ -691280,12 +691280,164 @@
     "media_url": ""
   },
   {
+    "description": "Needle",
+    "requested_datetime": "2026-12-14T00:45:56Z",
+    "address": "40 Ellery St 2, South Boston, MA 02127",
+    "lat": 42.32936288,
+    "long": -71.05822083,
+    "media_url": ""
+  },
+  {
+    "description": "-- auto translated (en) --\n1 Needle on Sidewalk\n-- original (fr-FR) --\n1 needle on sidewalk",
+    "requested_datetime": "2026-12-13T19:40:29Z",
+    "address": "Union Park St & Washington St",
+    "lat": 42.34114209,
+    "long": -71.0696789,
+    "media_url": "https://boston2-production.spotmobile.net/photos/2eznmsbllaywj8v9oz39paiaj6fk.jpg"
+  },
+  {
+    "description": "In the elevator to the pru on ring road and Boylston",
+    "requested_datetime": "2026-12-13T14:45:27Z",
+    "address": "1 Ring Rd, Back Bay, MA 02199",
+    "lat": 42.347637,
+    "long": -71.080434,
+    "media_url": ""
+  },
+  {
+    "description": "There were needles on Boston Common next to the shop that sells food with coffee and ice cream. My baby sister picked up and it was the size of her hand, but we took it out of her hand. She’s 2 years old.",
+    "requested_datetime": "2026-12-13T21:22:38Z",
+    "address": "139 Tremont St, Beacon Hill, MA 02108",
+    "lat": 42.35544,
+    "long": -71.063829,
+    "media_url": ""
+  },
+  {
+    "description": "Needle pickup",
+    "requested_datetime": "2026-12-13T22:15:34Z",
+    "address": "483 Southampton St, South Boston, MA 02127",
+    "lat": 42.32945333,
+    "long": -71.05824572,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-13T20:51:28Z",
+    "address": "884 Cummins Hwy, Mattapan, MA 02126",
+    "lat": 42.269022,
+    "long": -71.095599,
+    "media_url": ""
+  },
+  {
+    "description": "Multiple needles ",
+    "requested_datetime": "2026-12-13T02:17:10Z",
+    "address": "Bay St & S Sydney St",
+    "lat": 42.31061898,
+    "long": -71.05433751,
+    "media_url": "https://boston2-production.spotmobile.net/photos/6b9zybr5vo4qjg17je7ytwxfjavf.jpg"
+  },
+  {
+    "description": "Needles in the park under the big slide",
+    "requested_datetime": "2026-12-13T20:58:22Z",
+    "address": "1591 Dorchester Ave, Dorchester, MA 02124",
+    "lat": 42.29684835,
+    "long": -71.06136082,
+    "media_url": "https://boston2-production.spotmobile.net/photos/w8writtxbr4c1mwu6q3bgv1xdbtl.jpg"
+  },
+  {
+    "description": "needle on berkeley right on side of pine st inn",
+    "requested_datetime": "2026-12-13T04:42:36Z",
+    "address": "225 E Berkeley St, South End, MA 02118",
+    "lat": 42.34329916,
+    "long": -71.063836,
+    "media_url": "https://boston2-production.spotmobile.net/photos/z74mul77etmp2app3jvbtdm78gxm.jpg"
+  },
+  {
+    "description": "Needle in street ",
+    "requested_datetime": "2026-12-13T12:30:30Z",
+    "address": "84 E Brookline St, South End, MA 02118",
+    "lat": 42.33755943,
+    "long": -71.06997649,
+    "media_url": "https://boston2-production.spotmobile.net/photos/x91td0eyzl0sru8ry3xxe1fkwdau.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-13T07:07:21Z",
+    "address": "20 E Lenox St, Roxbury, MA 02118",
+    "lat": 42.334569,
+    "long": -71.0777115,
+    "media_url": ""
+  },
+  {
     "description": "Five needles on street / sidewalk in front of 881 Harrison ",
     "requested_datetime": "2026-12-13T01:47:15Z",
     "address": "874 Harrison Ave, Roxbury, MA 02118",
     "lat": 42.33411333,
     "long": -71.07613333,
     "media_url": "https://boston2-production.spotmobile.net/photos/9mytfxp311wcd9tz5sdt0baxz4iz.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-13T11:48:08Z",
+    "address": "Washington St & Massachusetts Ave, Roxbury, MA 02118",
+    "lat": 42.336459,
+    "long": -71.0770275,
+    "media_url": ""
+  },
+  {
+    "description": "Syringe just off the curb at this location.  Also some caps next to stairs. ",
+    "requested_datetime": "2026-12-13T14:51:50Z",
+    "address": "37 Worcester Sq, South End, MA 02118",
+    "lat": 42.33613713,
+    "long": -71.07415449,
+    "media_url": ""
+  },
+  {
+    "description": "needle debris in my front garden. urgently sweep including under the leaves. children live here. wtf",
+    "requested_datetime": "2026-12-13T15:21:08Z",
+    "address": "37 Worcester Sq 3, South End, MA 02118",
+    "lat": 42.3360832,
+    "long": -71.0742336,
+    "media_url": "https://boston2-production.spotmobile.net/photos/38w31ka1sjl7r76lh4r850ay8e3h.jpg"
+  },
+  {
+    "description": "Needle in street. ",
+    "requested_datetime": "2026-12-13T18:27:58Z",
+    "address": "51 E Concord St, South End, MA 02118",
+    "lat": 42.33684242,
+    "long": -71.07359059,
+    "media_url": "https://boston2-production.spotmobile.net/photos/kzm7v76zw93k6euc04hoirufapi1.jpg"
+  },
+  {
+    "description": "needle at 83 e Brookline ",
+    "requested_datetime": "2026-12-13T17:42:57Z",
+    "address": "83 E Brookline St 1, South End, MA 02118",
+    "lat": 42.33748288,
+    "long": -71.07008792,
+    "media_url": "https://boston2-production.spotmobile.net/photos/63p5ogse00fhcib8ihif2ejjv6iq.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-12T22:27:17Z",
+    "address": "100 Cambridge St, Downtown, MA 02114",
+    "lat": 42.360597,
+    "long": -71.06211,
+    "media_url": ""
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-13T15:52:26Z",
+    "address": "15-55 Sudbury St, Downtown, MA 02203",
+    "lat": 42.3612777,
+    "long": -71.05881076,
+    "media_url": "https://boston2-production.spotmobile.net/photos/v0v6eeuwbe0tmwl5yb8yrmui35ay.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-13T17:19:32Z",
+    "address": "393 Massachusetts Ave, Roxbury, MA 02115",
+    "lat": 42.34149,
+    "long": -71.0834715,
+    "media_url": ""
   },
   {
     "description": "",
@@ -691310,14 +691462,6 @@
     "lat": 42.33402145,
     "long": -71.07417138,
     "media_url": "https://boston2-production.spotmobile.net/photos/kldat0nm3155lqykhqdi7q5cemeo.jpg"
-  },
-  {
-    "description": "",
-    "requested_datetime": "2026-12-12T22:27:17Z",
-    "address": "100 Cambridge St, Downtown, MA 02114",
-    "lat": 42.360597,
-    "long": -71.06211,
-    "media_url": ""
   },
   {
     "description": "active drug use and needles",
