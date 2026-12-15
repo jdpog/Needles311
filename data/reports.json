@@ -673976,6 +673976,102 @@
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1785548746/boston/production/ihrnkunma6ltz1h4xyff.jpg#spot=b7610417-ac3b-4734-b308-375ae61dc377"
   },
   {
+    "description": "Needle pick up",
+    "requested_datetime": "2026-09-29T14:24:42Z",
+    "address": "Bird St & Hancock St",
+    "lat": 42.31481197,
+    "long": -71.06576051,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1790691858/boston/production/gnjxbuntiotealmigcxt.jpg"
+  },
+  {
+    "description": "Needles etc. ",
+    "requested_datetime": "2026-09-17T13:29:09Z",
+    "address": "Albany St & Massachusetts Ave",
+    "lat": 42.33354857,
+    "long": -71.07376791,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789651724/boston/production/kjgdfdd7uxfr5azsjqqm.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-09-17T12:09:26Z",
+    "address": "544P Massachusetts Ave, Boston, MA 02118",
+    "lat": 42.33857049,
+    "long": -71.07929282,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789646961/boston/production/d7cochdrlkeb69eoevae.jpg"
+  },
+  {
+    "description": "Needles on sidewalk ",
+    "requested_datetime": "2026-10-09T16:04:44Z",
+    "address": "Massachusetts Ave & Shirley St",
+    "lat": 42.32783818,
+    "long": -71.06572438,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791561877/boston/production/s6ixgehzbhzk6isujxbi.jpg"
+  },
+  {
+    "description": "Sharps container pickup ",
+    "requested_datetime": "2026-10-09T13:10:24Z",
+    "address": "8 Baker Ct, Boston, MA 02125",
+    "lat": 42.32503493,
+    "long": -71.06376557,
+    "media_url": ""
+  },
+  {
+    "description": "Needle bay village alleyway between broadway and St Charles’s Sout",
+    "requested_datetime": "2026-10-09T11:50:52Z",
+    "address": "73-75 Charles St S, Boston, MA 02116",
+    "lat": 42.35020164,
+    "long": -71.0668227,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791546647/boston/production/vviicy2949fnyqp8izsl.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-10-08T12:24:24Z",
+    "address": "637-637A Tremont St, Boston, MA 02118",
+    "lat": 42.3423183,
+    "long": -71.07498861,
+    "media_url": ""
+  },
+  {
+    "description": "Needle near tree on w Springfield street near corner of Washington st",
+    "requested_datetime": "2026-10-08T12:30:38Z",
+    "address": "1721-1735 Washington St, Boston, MA 02118",
+    "lat": 42.3371825,
+    "long": -71.0764639,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791462634/boston/production/ea2djt4ureyvh8sa5ncd.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-10-08T12:44:59Z",
+    "address": "850 Harrison Ave, South End, MA 02118",
+    "lat": 42.334722,
+    "long": -71.0741655,
+    "media_url": ""
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-10-08T12:41:53Z",
+    "address": "811 Harrison Ave, Boston, MA 02118",
+    "lat": 42.33574305,
+    "long": -71.07434547,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791463311/boston/production/grhqfaa6lhxb7qqjzkv3.jpg"
+  },
+  {
+    "description": "Bloody clothing, used \n\nneedles",
+    "requested_datetime": "2026-10-08T12:05:10Z",
+    "address": "252-252A W Newton St, Boston, MA 02115",
+    "lat": 42.34464539,
+    "long": -71.08124324,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791461105/boston/production/l13xkbyvd3s96jyo3zk6.jpg"
+  },
+  {
+    "description": "Dirty needle.  Please come to the front desk of the 33 Gainsborough building.  The security officer will show you where the needle is.",
+    "requested_datetime": "2026-10-07T12:42:00Z",
+    "address": "33 Gainsborough St, Boston, MA 02115",
+    "lat": 42.34120614,
+    "long": -71.08602044,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791376913/boston/production/yuf9xtf0cevfrrxfcsut.jpg"
+  },
+  {
     "description": "",
     "requested_datetime": "2026-10-07T11:47:15Z",
     "address": "1810-1854 Washington St, Boston, MA 02118",
@@ -684008,14 +684104,6 @@
     "media_url": ""
   },
   {
-    "description": "Needles on sidewalk ",
-    "requested_datetime": "2026-10-09T16:04:44Z",
-    "address": "Massachusetts Ave & Shirley St",
-    "lat": 42.32783818,
-    "long": -71.06572438,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791561877/boston/production/s6ixgehzbhzk6isujxbi.jpg"
-  },
-  {
     "description": "Needles",
     "requested_datetime": "2026-10-09T15:15:32Z",
     "address": "30-34 E Concord St, Boston, MA 02118",
@@ -684064,14 +684152,6 @@
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791551680/boston/production/simpfdwfgahcz8dig7kl.jpg"
   },
   {
-    "description": "Sharps container pickup ",
-    "requested_datetime": "2026-10-09T13:10:24Z",
-    "address": "8 Baker Ct, Boston, MA 02125",
-    "lat": 42.32503493,
-    "long": -71.06376557,
-    "media_url": ""
-  },
-  {
     "description": "Many needles found on job site when excavating",
     "requested_datetime": "2026-10-09T12:59:06Z",
     "address": "568-574 Columbia Rd, Boston, MA 02125",
@@ -684118,14 +684198,6 @@
     "lat": 42.33960196,
     "long": -71.08051419,
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791544153/boston/production/g9dp3t0oq2urbxkdvvz8.jpg"
-  },
-  {
-    "description": "Needle bay village alleyway between broadway and St Charles’s Sout",
-    "requested_datetime": "2026-10-09T11:50:52Z",
-    "address": "73-75 Charles St S, Boston, MA 02116",
-    "lat": 42.35020164,
-    "long": -71.0668227,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791546647/boston/production/vviicy2949fnyqp8izsl.jpg"
   },
   {
     "description": "Needles in the alley between Upton and Union Park at 9 Upton",
@@ -684377,14 +684449,6 @@
   },
   {
     "description": "",
-    "requested_datetime": "2026-10-08T12:44:59Z",
-    "address": "850 Harrison Ave, South End, MA 02118",
-    "lat": 42.334722,
-    "long": -71.0741655,
-    "media_url": ""
-  },
-  {
-    "description": "",
     "requested_datetime": "2026-10-08T11:20:52Z",
     "address": "1948-1950 Washington St, Boston, MA 02118",
     "lat": 42.334083,
@@ -684424,44 +684488,12 @@
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791456979/boston/production/rph8wvboevsg77yvt7kr.jpg"
   },
   {
-    "description": "Needle ",
-    "requested_datetime": "2026-10-08T12:41:53Z",
-    "address": "811 Harrison Ave, Boston, MA 02118",
-    "lat": 42.33574305,
-    "long": -71.07434547,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791463311/boston/production/grhqfaa6lhxb7qqjzkv3.jpg"
-  },
-  {
-    "description": "Needle near tree on w Springfield street near corner of Washington st",
-    "requested_datetime": "2026-10-08T12:30:38Z",
-    "address": "1721-1735 Washington St, Boston, MA 02118",
-    "lat": 42.3371825,
-    "long": -71.0764639,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791462634/boston/production/ea2djt4ureyvh8sa5ncd.jpg"
-  },
-  {
-    "description": "Needle",
-    "requested_datetime": "2026-10-08T12:24:24Z",
-    "address": "637-637A Tremont St, Boston, MA 02118",
-    "lat": 42.3423183,
-    "long": -71.07498861,
-    "media_url": ""
-  },
-  {
     "description": "Multiple used syringes on public interior sidewalk/path where kids walk to school near corner of Perry st. And Harrison Avenue ",
     "requested_datetime": "2026-10-08T12:09:05Z",
     "address": "2-98 Perry St, Boston, MA 02118",
     "lat": 42.34275381,
     "long": -71.06628764,
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791461230/boston/production/ptd27xgdk2j9ondmduea.jpg"
-  },
-  {
-    "description": "Bloody clothing, used \n\nneedles",
-    "requested_datetime": "2026-10-08T12:05:10Z",
-    "address": "252-252A W Newton St, Boston, MA 02115",
-    "lat": 42.34464539,
-    "long": -71.08124324,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791461105/boston/production/l13xkbyvd3s96jyo3zk6.jpg"
   },
   {
     "description": "Needle",
@@ -684646,14 +684678,6 @@
     "lat": 42.36848358,
     "long": -71.05391506,
     "media_url": ""
-  },
-  {
-    "description": "Dirty needle.  Please come to the front desk of the 33 Gainsborough building.  The security officer will show you where the needle is.",
-    "requested_datetime": "2026-10-07T12:42:00Z",
-    "address": "33 Gainsborough St, Boston, MA 02115",
-    "lat": 42.34120614,
-    "long": -71.08602044,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1791376913/boston/production/yuf9xtf0cevfrrxfcsut.jpg"
   },
   {
     "description": "Needle pick up",
@@ -686246,14 +686270,6 @@
     "lat": 42.3321551,
     "long": -71.07979647,
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1790684020/boston/production/wdpivd9snrbkwd4bytox.jpg"
-  },
-  {
-    "description": "Needle pick up",
-    "requested_datetime": "2026-09-29T14:24:42Z",
-    "address": "Bird St & Hancock St",
-    "lat": 42.31481197,
-    "long": -71.06576051,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1790691858/boston/production/gnjxbuntiotealmigcxt.jpg"
   },
   {
     "description": "Needle ",
@@ -688896,14 +688912,6 @@
     "media_url": ""
   },
   {
-    "description": "Needles etc. ",
-    "requested_datetime": "2026-09-17T13:29:09Z",
-    "address": "Albany St & Massachusetts Ave",
-    "lat": 42.33354857,
-    "long": -71.07376791,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789651724/boston/production/kjgdfdd7uxfr5azsjqqm.jpg"
-  },
-  {
     "description": "Needle ",
     "requested_datetime": "2026-09-17T12:51:25Z",
     "address": "552 Columbus Ave, Boston, MA 02118",
@@ -688934,14 +688942,6 @@
     "lat": 42.33990317,
     "long": -71.07967615,
     "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789645720/boston/production/upzxliezrvjvxy7yudcy.jpg"
-  },
-  {
-    "description": "Needle",
-    "requested_datetime": "2026-09-17T12:09:26Z",
-    "address": "544P Massachusetts Ave, Boston, MA 02118",
-    "lat": 42.33857049,
-    "long": -71.07929282,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789646961/boston/production/d7cochdrlkeb69eoevae.jpg"
   },
   {
     "description": "Needle clean up. 33 Gainsborough street. Inside bike rack area ",
@@ -691280,12 +691280,340 @@
     "media_url": ""
   },
   {
+    "description": "  Needles",
+    "requested_datetime": "2026-12-14T22:12:24Z",
+    "address": "Newcomb St & Reed St",
+    "lat": 42.33397665,
+    "long": -71.07833434,
+    "media_url": "https://boston2-production.spotmobile.net/photos/8257if72xqrcm33yr5j3my0j5ik9.jpg"
+  },
+  {
+    "description": "intersection Reed st and E Lenox ",
+    "requested_datetime": "2026-12-14T23:00:16Z",
+    "address": "E Lenox St & Reed St",
+    "lat": 42.33418315,
+    "long": -71.077407,
+    "media_url": "https://boston2-production.spotmobile.net/photos/yk5o55s5ux634qjj8oc04g94huky.jpg"
+  },
+  {
+    "description": "E Lenox st sidewalk beside rosie's place ",
+    "requested_datetime": "2026-12-14T22:26:45Z",
+    "address": "E Lenox St & Reed St",
+    "lat": 42.33384806,
+    "long": -71.07733425,
+    "media_url": "https://boston2-production.spotmobile.net/photos/gd6m98ziyrpd941zlnx66eiqqzhc.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-15T00:02:05Z",
+    "address": "Broadway & Frontage Rd",
+    "lat": 42.34389695,
+    "long": -71.061617,
+    "media_url": "https://boston2-production.spotmobile.net/photos/r3oefmse5zrxbf1a7svh0ogyf9u1.jpg"
+  },
+  {
+    "description": "Needle across from\n14 F street, by tree in front of converted church apartments ",
+    "requested_datetime": "2026-12-14T21:28:27Z",
+    "address": "16 F St, South Boston, MA 02127",
+    "lat": 42.33366153,
+    "long": -71.05139791,
+    "media_url": "https://boston2-production.spotmobile.net/photos/oqz16v0amr17n15xdulad1e9ipd8.jpg"
+  },
+  {
+    "description": "Needles, orange caps and other pieces of the harm reduction kits alongside the South Bay Harbor Trail abutting 400 Frontage. Thanks ",
+    "requested_datetime": "2026-12-14T20:41:24Z",
+    "address": "400 Frontage Rd, South Boston, MA 02118",
+    "lat": 42.34143877,
+    "long": -71.06195333,
+    "media_url": "https://boston2-production.spotmobile.net/photos/0dxfjsh2ezbfzlfb1odd11f3bfm1.jpg"
+  },
+  {
+    "description": "Drug bag and needle removal needed ",
+    "requested_datetime": "2026-12-14T21:23:16Z",
+    "address": "216 Commonwealth Ave, Back Bay, MA 02116",
+    "lat": 42.35044107,
+    "long": -71.08116311,
+    "media_url": "https://boston2-production.spotmobile.net/photos/4qy9oshubvyasjxnz34bil555fwu.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-14T21:09:57Z",
+    "address": "216 Commonwealth Ave, Back Bay, MA 02116",
+    "lat": 42.350643,
+    "long": -71.0812485,
+    "media_url": ""
+  },
+  {
+    "description": "Needle on the right top step of stairs going down into Copley station by the BPL library. ",
+    "requested_datetime": "2026-12-14T21:52:32Z",
+    "address": "640 Boylston St, Back Bay, MA 02116",
+    "lat": 42.34995019,
+    "long": -71.07773313,
+    "media_url": ""
+  },
+  {
+    "description": "Three needles on each side of path near fountain ",
+    "requested_datetime": "2026-12-14T21:05:12Z",
+    "address": "543 Massachusetts Ave, Roxbury, MA 02118",
+    "lat": 42.33824526,
+    "long": -71.07944035,
+    "media_url": "https://boston2-production.spotmobile.net/photos/0irsfo8ztz71s9p4s5tzeq0gf4wl.jpg"
+  },
+  {
+    "description": "Needle pick up and trash all over the property! There is a huge rat issue on the property that management keeps ignoring. Before maintenance would be out every morning picking up trash but not anymore there is trash scattered all through the property. Residents are not suppose to have gardens and yet many do contributing to the rat issue ",
+    "requested_datetime": "2026-12-14T20:21:46Z",
+    "address": "552 Georgetowne Dr, West Roxbury, MA 02136",
+    "lat": 42.25717045,
+    "long": -71.14416476,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ahsxoj9mwq5ebu3vmp9um4ybyb95.jpg"
+  },
+  {
+    "description": "Needle BEHIND 40 Williams St",
+    "requested_datetime": "2026-12-14T19:20:20Z",
+    "address": "40 Williams St 1, Roxbury, MA 02119",
+    "lat": 42.3326059,
+    "long": -71.0831525,
+    "media_url": "https://boston2-production.spotmobile.net/photos/3is48mkywh61tjpwrnio6anajf8h.jpg"
+  },
+  {
+    "description": "several needles along the orange line inbound tracks at mass ave station",
+    "requested_datetime": "2026-12-14T19:13:40Z",
+    "address": "396 Northampton St, Roxbury, MA 02118",
+    "lat": 42.34080041,
+    "long": -71.08405422,
+    "media_url": "https://boston2-production.spotmobile.net/photos/su3jp0l54jh69v23ho8ce7tqce8r.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-14T18:41:12Z",
+    "address": "219 Cambridge St, Allston, MA 02134",
+    "lat": 42.35823,
+    "long": -71.1262575,
+    "media_url": ""
+  },
+  {
+    "description": "needle uncapped",
+    "requested_datetime": "2026-12-14T18:00:46Z",
+    "address": "Binford St & Necco St",
+    "lat": 42.34837618,
+    "long": -71.0526938,
+    "media_url": "https://boston2-production.spotmobile.net/photos/7hx7rnbqpap8v1eusvdpqu8rcpo5.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-14T17:40:47Z",
+    "address": "545 Albany St, South End, MA 02118",
+    "lat": 42.33807259,
+    "long": -71.0672999,
+    "media_url": "https://boston2-production.spotmobile.net/photos/wsci5ugb637hta10tsqppo8ugm5r.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-14T17:17:43Z",
+    "address": "21 Sanger St 2, South Boston, MA 02127",
+    "lat": 42.33166391,
+    "long": -71.04207887,
+    "media_url": "https://boston2-production.spotmobile.net/photos/496g3lzcd3st1b95u8islwg3q9re.jpg"
+  },
+  {
+    "description": "Needles behind 731 Harrison Ave in Public Alley 710",
+    "requested_datetime": "2026-12-14T17:08:42Z",
+    "address": "731 Harrison Ave, South End, MA 02118",
+    "lat": 42.33804047,
+    "long": -71.07184374,
+    "media_url": "https://boston2-production.spotmobile.net/photos/06guo3zas6xqvzzsk0s6u1lj80o6.jpg"
+  },
+  {
+    "description": "Needle pickup in planter",
+    "requested_datetime": "2026-12-14T17:11:48Z",
+    "address": "461 Shawmut Ave, South End, MA 02118",
+    "lat": 42.33912324,
+    "long": -71.07555643,
+    "media_url": "https://boston2-production.spotmobile.net/photos/l12fx843uz9l5bjscj89s3iy29y3.jpg"
+  },
+  {
+    "description": "10 syringes at 710 Albany Street parking garage on level 7 nw.",
+    "requested_datetime": "2026-12-14T15:05:22Z",
+    "address": "Albany St & E Concord St",
+    "lat": 42.33501162,
+    "long": -71.07117266,
+    "media_url": ""
+  },
+  {
+    "description": "Side steps of 296 Huntington Ave, Boston, MA",
+    "requested_datetime": "2026-12-14T15:06:28Z",
+    "address": "294 Huntington Ave, Fenway, MA 02115",
+    "lat": 42.3410937,
+    "long": -71.08685978,
+    "media_url": "https://boston2-production.spotmobile.net/photos/3e9wv9xnu0ut3i383ir9a8wvi23d.jpg"
+  },
+  {
+    "description": "Syringe and broken needle in gutter by trash can in front of PLS",
+    "requested_datetime": "2026-12-14T15:00:43Z",
+    "address": "781 Tremont St, South End, MA 02118",
+    "lat": 42.33949298,
+    "long": -71.08044164,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ecrsq8q8jlwg3cmn93uhzcydc7p8.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-14T14:25:37Z",
+    "address": "373 Northampton St, Roxbury, MA 02118",
+    "lat": 42.340617,
+    "long": -71.082846,
+    "media_url": "https://boston2-production.spotmobile.net/photos/m0vw67l3ybi6s8g3pc11r4g5rk6t.jpg"
+  },
+  {
+    "description": "Clean up needles and debris has been here for weeks if not months ",
+    "requested_datetime": "2026-12-14T14:24:11Z",
+    "address": "125-131 Lincoln St, Leather District, MA 02111",
+    "lat": 42.35156523,
+    "long": -71.05850992,
+    "media_url": "https://boston2-production.spotmobile.net/photos/x4hcpq30ic1eoby0anseydsfy1ki.jpg"
+  },
+  {
+    "description": "Three needles up against wall along T tracks ",
+    "requested_datetime": "2026-12-14T14:07:56Z",
+    "address": "Oakdale St & Oakdale Ter",
+    "lat": 42.311795,
+    "long": -71.10682783,
+    "media_url": "https://boston2-production.spotmobile.net/photos/xuxb1fz2hmqpo5poo5ezzr2t4tey.jpg"
+  },
+  {
+    "description": "Another needle near the three just reported but in a different spot along the wall. Also your app has something off—keeps asking about a bluebike! ",
+    "requested_datetime": "2026-12-14T14:10:07Z",
+    "address": "Oakdale St & Oakdale Ter",
+    "lat": 42.31163,
+    "long": -71.10696383,
+    "media_url": "https://boston2-production.spotmobile.net/photos/40ekwicmx2cnrru7f9bdy2ia2q2w.jpg"
+  },
+  {
+    "description": "Needle found at Nira Rock. Had no time to check for others",
+    "requested_datetime": "2026-12-14T12:55:28Z",
+    "address": "22 Nira Ave, Jamaica Plain, MA 02130",
+    "lat": 42.32532838,
+    "long": -71.10977319,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ajkfomkuts6ogfurhve54ez8n1tw.jpg"
+  },
+  {
+    "description": "2 needles in the street, one is visible and the other is under the black car. In front of 58 E Springfield ",
+    "requested_datetime": "2026-12-14T13:12:03Z",
+    "address": "E Springfield St & Harrison Ave",
+    "lat": 42.33556167,
+    "long": -71.07458617,
+    "media_url": "https://boston2-production.spotmobile.net/photos/vox8oaa8nohd330jmg18a5x6rm6r.jpg"
+  },
+  {
+    "description": "Back alley of 255 st botolph street",
+    "requested_datetime": "2026-12-14T13:09:58Z",
+    "address": "255 Saint Botolph St, Fenway, MA 02115",
+    "lat": 42.34131279,
+    "long": -71.08525049,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ffkwwuit99akwe6otvgpni2o47sk.jpg"
+  },
+  {
+    "description": "Length of newcomb street between Washington St and Reed St intersections are heavily littered with trash, abandoned clothes, needle caps, broken glass,… \n  ",
+    "requested_datetime": "2026-12-14T05:07:38Z",
+    "address": "11 Newcomb St, Roxbury, MA 02118",
+    "lat": 42.33421026,
+    "long": -71.07864283,
+    "media_url": "https://boston2-production.spotmobile.net/photos/61u39rnb47833mgod99lqkzn7f26.jpg"
+  },
+  {
+    "description": "Needle in the shrubs",
+    "requested_datetime": "2026-12-14T13:15:21Z",
+    "address": "392-400 Massachusetts Ave, South End, MA 02118",
+    "lat": 42.34154724,
+    "long": -71.0828759,
+    "media_url": "https://boston2-production.spotmobile.net/photos/0a6gwfl6dh6zm3hvistycit2ym5b.jpg"
+  },
+  {
+    "description": "Needle with other drug debris",
+    "requested_datetime": "2026-12-14T13:18:12Z",
+    "address": "19 Albemarle St, Back Bay, MA 02115",
+    "lat": 42.3419618,
+    "long": -71.08264667,
+    "media_url": "https://boston2-production.spotmobile.net/photos/jqyvc3djowcboo2uzf6r5iabx2eb.jpg"
+  },
+  {
+    "description": "Needles ",
+    "requested_datetime": "2026-12-14T13:01:12Z",
+    "address": "Carleton St & Private Alley No. 546",
+    "lat": 42.346306,
+    "long": -71.07761402,
+    "media_url": "https://boston2-production.spotmobile.net/photos/zryi7n9c61mz1fpg2t8ffopghy1x.jpg"
+  },
+  {
+    "description": " Needles on street light control\nBox",
+    "requested_datetime": "2026-12-14T02:29:12Z",
+    "address": "9-13 Gray St, South End, MA 02116",
+    "lat": 42.34582305,
+    "long": -71.07083017,
+    "media_url": "https://boston2-production.spotmobile.net/photos/xa7n2vudp79et746ldbwh8l6z9hu.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-14T12:48:11Z",
+    "address": "6 Newcastle Ct, Roxbury, MA 02118",
+    "lat": 42.34039667,
+    "long": -71.08307783,
+    "media_url": "https://boston2-production.spotmobile.net/photos/nmmoeeehq8pqjca7wbaagjg8ph9e.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-13T17:19:32Z",
+    "address": "393 Massachusetts Ave, Roxbury, MA 02115",
+    "lat": 42.34149,
+    "long": -71.0834715,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-14T12:25:18Z",
+    "address": "Massachusetts Ave & Washington St, Roxbury, MA 02118",
+    "lat": 42.336459,
+    "long": -71.0770275,
+    "media_url": ""
+  },
+  {
+    "description": "Needle pickup",
+    "requested_datetime": "2026-12-13T22:15:34Z",
+    "address": "483 Southampton St, South Boston, MA 02127",
+    "lat": 42.32945333,
+    "long": -71.05824572,
+    "media_url": ""
+  },
+  {
     "description": "Needle",
     "requested_datetime": "2026-12-14T00:45:56Z",
     "address": "40 Ellery St 2, South Boston, MA 02127",
     "lat": 42.32936288,
     "long": -71.05822083,
     "media_url": ""
+  },
+  {
+    "description": "Crack pipe outside ",
+    "requested_datetime": "2026-12-14T12:00:56Z",
+    "address": "25 Monsignor Reynolds Way, South End, MA 02118",
+    "lat": 42.33991411,
+    "long": -71.07056986,
+    "media_url": "https://boston2-production.spotmobile.net/photos/oha8ifkcsllnrbnqnme7yz0w2mem.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-14T04:44:30Z",
+    "address": "1902A-1904 Washington St, Roxbury, MA 02118",
+    "lat": 42.33450922,
+    "long": -71.07905373,
+    "media_url": "https://boston2-production.spotmobile.net/photos/05rskj98k1ppzrs0i86cdv9grp25.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-14T04:46:01Z",
+    "address": "1 Newcomb St, Roxbury, MA 02118",
+    "lat": 42.33425748,
+    "long": -71.07873466,
+    "media_url": "https://boston2-production.spotmobile.net/photos/549ppl9zvnvtqv0idw78ctavt3bo.jpg"
   },
   {
     "description": "-- auto translated (en) --\n1 Needle on Sidewalk\n-- original (fr-FR) --\n1 needle on sidewalk",
@@ -691309,14 +691637,6 @@
     "address": "139 Tremont St, Beacon Hill, MA 02108",
     "lat": 42.35544,
     "long": -71.063829,
-    "media_url": ""
-  },
-  {
-    "description": "Needle pickup",
-    "requested_datetime": "2026-12-13T22:15:34Z",
-    "address": "483 Southampton St, South Boston, MA 02127",
-    "lat": 42.32945333,
-    "long": -71.05824572,
     "media_url": ""
   },
   {
@@ -691430,14 +691750,6 @@
     "lat": 42.3612777,
     "long": -71.05881076,
     "media_url": "https://boston2-production.spotmobile.net/photos/v0v6eeuwbe0tmwl5yb8yrmui35ay.jpg"
-  },
-  {
-    "description": "",
-    "requested_datetime": "2026-12-13T17:19:32Z",
-    "address": "393 Massachusetts Ave, Roxbury, MA 02115",
-    "lat": 42.34149,
-    "long": -71.0834715,
-    "media_url": ""
   },
   {
     "description": "",
