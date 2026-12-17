@@ -673976,6 +673976,14 @@
     "media_url": "https://boston2-production.spotmobile.net/tickets/101006726898/photos.jpg"
   },
   {
+    "description": "My toddler picked up this needle cap ",
+    "requested_datetime": "2026-09-20T20:56:23Z",
+    "address": "95R G St, Boston, MA 02127",
+    "lat": 42.33277853,
+    "long": -71.04562943,
+    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789937736/boston/production/mlyye9t8zyaekqsgew8l.jpg"
+  },
+  {
     "description": "Needle pick up",
     "requested_datetime": "2026-09-29T14:24:42Z",
     "address": "Bird St & Hancock St",
@@ -688096,14 +688104,6 @@
     "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00327816/photos.jpg"
   },
   {
-    "description": "My toddler picked up this needle cap ",
-    "requested_datetime": "2026-09-20T20:56:23Z",
-    "address": "95R G St, Boston, MA 02127",
-    "lat": 42.33277853,
-    "long": -71.04562943,
-    "media_url": "https://boston2-production.spotmobile.net/image/upload/v1789937736/boston/production/mlyye9t8zyaekqsgew8l.jpg"
-  },
-  {
     "description": "",
     "requested_datetime": "2026-09-20T21:09:46Z",
     "address": "373 Northampton St, Boston, MA 02118",
@@ -691278,6 +691278,110 @@
     "lat": 42.36115217,
     "long": -71.06210232,
     "media_url": ""
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-17T00:51:39Z",
+    "address": "285 Columbus Ave, Back Bay, MA 02116",
+    "lat": 42.3474645,
+    "long": -71.07389789,
+    "media_url": "https://boston2-production.spotmobile.net/photos/wm1u616v4ebiihb166vbgx7pppmo.jpg"
+  },
+  {
+    "description": "Syringe ",
+    "requested_datetime": "2026-12-17T00:25:15Z",
+    "address": "5 Douglas St 2, South Boston, MA 02127",
+    "lat": 42.33091069,
+    "long": -71.04281231,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00423884/photos.jpg"
+  },
+  {
+    "description": "2 needles on the corner on St Stephen St and Gainsborough St",
+    "requested_datetime": "2026-12-16T22:10:21Z",
+    "address": "Gainsborough St & Private Alley No. 817 & Public Alley No. 801",
+    "lat": 42.34188056,
+    "long": -71.08705833,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00423757/photos.jpg"
+  },
+  {
+    "description": "Needle pickup ",
+    "requested_datetime": "2026-12-16T17:17:46Z",
+    "address": "1400 Washington St, South End, MA 02118",
+    "lat": 42.34094038,
+    "long": -71.07000957,
+    "media_url": "https://boston2-production.spotmobile.net/photos/twd7hjbtj9yjfagm82ccs8r3jcwv.jpg"
+  },
+  {
+    "description": "sharps in trash barrel across from faulkner",
+    "requested_datetime": "2026-12-16T16:20:11Z",
+    "address": "Allandale St & Centre St",
+    "lat": 42.30075833,
+    "long": -71.127075,
+    "media_url": "https://boston2-production.spotmobile.net/photos/062tu9247jbhmpsry3iacju7o16s.jpg"
+  },
+  {
+    "description": "Needle found",
+    "requested_datetime": "2026-12-16T15:23:18Z",
+    "address": "86 W Springfield St 2, South End, MA 02118",
+    "lat": 42.33729341,
+    "long": -71.076887,
+    "media_url": "https://boston2-production.spotmobile.net/photos/olihil2r2f06d7b7qoid4tp78mdm.jpg"
+  },
+  {
+    "description": "Needle on the southwest corridor ",
+    "requested_datetime": "2026-12-16T14:08:28Z",
+    "address": "Rosemary St & Spalding St",
+    "lat": 42.30420166,
+    "long": -71.11192078,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00423058/photos.jpg"
+  },
+  {
+    "description": "Needle usage",
+    "requested_datetime": "2026-12-16T14:09:41Z",
+    "address": "16 Worcester Sq, South End, MA 02118",
+    "lat": 42.33678273,
+    "long": -71.07471603,
+    "media_url": "https://boston2-production.spotmobile.net/photos/qg0shfy0lodhr2y2vjjxq6d6jdux.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-16T13:57:39Z",
+    "address": "Harrison Ave & Worcester Sq",
+    "lat": 42.3359711,
+    "long": -71.0738547,
+    "media_url": "https://boston2-production.spotmobile.net/photos/htjb1rjt8a1tscb8vmmccf0n8ipf.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-16T14:00:49Z",
+    "address": "Dalton St & Scotia St, Back Bay, MA 02199",
+    "lat": 42.346755,
+    "long": -71.0850285,
+    "media_url": ""
+  },
+  {
+    "description": "Needle in street outside of 27 Charles street ",
+    "requested_datetime": "2026-12-16T12:38:22Z",
+    "address": "Charles St & Freeman St",
+    "lat": 42.300255,
+    "long": -71.06300283,
+    "media_url": "https://boston2-production.spotmobile.net/photos/k5g6r3w6qyoys824g6lv3l2qs4na.jpg"
+  },
+  {
+    "description": "Needle on sidewalk",
+    "requested_datetime": "2026-12-16T12:07:09Z",
+    "address": "Tremont St & Worcester St",
+    "lat": 42.34007471,
+    "long": -71.07863701,
+    "media_url": "https://boston2-production.spotmobile.net/photos/swzv5xnsol9nau0evj59eaz4yl0n.jpg"
+  },
+  {
+    "description": "Needle pickup",
+    "requested_datetime": "2026-12-16T04:44:11Z",
+    "address": "Harrison Ave & Private Alley No. 7216",
+    "lat": 42.33628336,
+    "long": -71.07360061,
+    "media_url": "https://boston2-production.spotmobile.net/photos/zieq6hfgb3u05952s3dltgfaaiqj.jpg"
   },
   {
     "description": "There is at least one discarded syringe, maybe more, at the top of Nira Rock near the main climbing rock.",
