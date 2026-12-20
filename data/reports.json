@@ -691280,6 +691280,150 @@
     "media_url": ""
   },
   {
+    "description": "",
+    "requested_datetime": "2026-12-20T00:26:31Z",
+    "address": "301 Washington St, Brighton, MA 02135",
+    "lat": 42.349401,
+    "long": -71.1505485,
+    "media_url": ""
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-19T20:14:10Z",
+    "address": "395-397 Massachusetts Ave, Roxbury, MA 02118",
+    "lat": 42.34116828,
+    "long": -71.08345473,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00426667/photos.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-19T19:35:34Z",
+    "address": "30 Howland St, Roxbury, MA 02121",
+    "lat": 42.312573,
+    "long": -71.0859825,
+    "media_url": ""
+  },
+  {
+    "description": "Needle outside of 855 commonwealth avenue in the garden bed to the left of the entrance way",
+    "requested_datetime": "2026-12-19T19:12:51Z",
+    "address": "871 Commonwealth Ave, Allston, MA 02215",
+    "lat": 42.35121879,
+    "long": -71.11444328,
+    "media_url": "https://boston2-production.spotmobile.net/photos/9lbjg7k2cc35tew6ysdkjusq6kbp.jpg"
+  },
+  {
+    "description": "Needle pick up",
+    "requested_datetime": "2026-12-19T19:16:46Z",
+    "address": "Massachusetts Ave & Public Alley No. 414 & Public Alley No. 908",
+    "lat": 42.35051419,
+    "long": -71.08920967,
+    "media_url": "https://boston2-production.spotmobile.net/photos/v99z0y9ndpog7y4dmf3c5yseo6hz.jpg"
+  },
+  {
+    "description": "Long Wharf end of pier ",
+    "requested_datetime": "2026-12-19T19:10:42Z",
+    "address": "206-214 Atlantic Ave, Downtown, MA 02110",
+    "lat": 42.36027939,
+    "long": -71.04779319,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00426596/photos.jpg"
+  },
+  {
+    "description": "Needle in tree pit outside 31 Worcester sq",
+    "requested_datetime": "2026-12-19T17:41:25Z",
+    "address": "Worcester Sq",
+    "lat": 42.33626695,
+    "long": -71.07435699,
+    "media_url": "https://boston2-production.spotmobile.net/photos/apdba8n7h60mcwzi456rpsxsnko1.jpg"
+  },
+  {
+    "description": "Needle pick up",
+    "requested_datetime": "2026-12-19T16:31:47Z",
+    "address": "Bird St & Hancock St & Jerome St",
+    "lat": 42.31490722,
+    "long": -71.06597645,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ec8oaytls2e9l66kvfhc6qlcowyk.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-19T15:38:42Z",
+    "address": "120 Huntington Ave, Back Bay, MA 02116",
+    "lat": 42.345522,
+    "long": -71.0810685,
+    "media_url": ""
+  },
+  {
+    "description": "1 needle near alley off Harrison near gifu teriyaki and sushi",
+    "requested_datetime": "2026-12-19T15:12:27Z",
+    "address": "Harrison Ave & Trask St",
+    "lat": 42.33466389,
+    "long": -71.07553611,
+    "media_url": "https://boston2-production.spotmobile.net/photos/nwx2itc3b39dnyqenb9ai8xybanw.jpg"
+  },
+  {
+    "description": "Per prior report - the needles were on several stairs and crew should walk entire stairwell.  Garage entrance is off harrison ave",
+    "requested_datetime": "2026-12-19T14:30:01Z",
+    "address": "720 Harrison Ave, South End, MA 02118",
+    "lat": 42.33795203,
+    "long": -71.07079402,
+    "media_url": "https://boston2-production.spotmobile.net/photos/3m4t5mnfanv30h40qbh225w0x16n.jpg"
+  },
+  {
+    "description": "\nMANY needles",
+    "requested_datetime": "2026-12-19T14:26:48Z",
+    "address": "52 E Springfield St Bsmt, South End, MA 02118",
+    "lat": 42.33577857,
+    "long": -71.07475849,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00426327/photos.jpg"
+  },
+  {
+    "description": "at least 2 needles at corner Harrison Mass Ave ",
+    "requested_datetime": "2026-12-19T14:13:44Z",
+    "address": "702 Massachusetts Ave 1, South End, MA 02118",
+    "lat": 42.33516667,
+    "long": -71.07495,
+    "media_url": "https://boston2-production.spotmobile.net/photos/pafecwab964hxk4w4osdzy58umkq.jpg"
+  },
+  {
+    "description": "Needle on sidewalk in front of 27 E Springfield ",
+    "requested_datetime": "2026-12-19T14:00:08Z",
+    "address": "27 E Springfield St, South End, MA 02118",
+    "lat": 42.33622735,
+    "long": -71.07547179,
+    "media_url": ""
+  },
+  {
+    "description": "In alley behind 30 E springfield by light pole in alley",
+    "requested_datetime": "2026-12-19T13:12:55Z",
+    "address": "30 E Springfield St, South End, MA 02118",
+    "lat": 42.33637914,
+    "long": -71.07508413,
+    "media_url": "https://boston2-production.spotmobile.net/photos/f5yxndr3drgnblmlfo6wul3xtk9y.jpg"
+  },
+  {
+    "description": "Needle on sidewalk ",
+    "requested_datetime": "2026-12-19T12:44:15Z",
+    "address": "192 W Springfield St, South End, MA 02118",
+    "lat": 42.34005219,
+    "long": -71.08005061,
+    "media_url": "https://boston2-production.spotmobile.net/photos/huzq4jb5ghen90cdyojuf12pfvoi.jpg"
+  },
+  {
+    "description": "In alleyway between 75 Burbank Street and Moreville house parking lot, dozens of needles seem to have been dumped on the ground. ",
+    "requested_datetime": "2026-12-17T16:03:16Z",
+    "address": "75 Burbank St 102, Fenway, MA 02115",
+    "lat": 42.344703,
+    "long": -71.089119,
+    "media_url": "https://boston2-production.spotmobile.net/photos/i3yt1en36imtofxymicvl8f8fpcw.jpg"
+  },
+  {
+    "description": "I’m a property owner in Boston’s South End. My tenant has discovered several discarded syringes with exposed needles immediately outside the rear entrance of our residential building. This poses a health and safety hazard to our residents. Could you please dispatch the Mobile Sharps Team to remove them?\r\n\r\n70 E Brookline Street unit # 1 back entry way step down \r\nBoston MA 02118",
+    "requested_datetime": "2026-12-19T02:33:08Z",
+    "address": "70 E Brookline St, South End, MA 02118",
+    "lat": 42.33797778,
+    "long": -71.070075,
+    "media_url": "https://boston2-production.spotmobile.net/photos/w558k1olvgi7xmo1oxkfpdt9nll4.jpg"
+  },
+  {
     "description": "Needles in stairwell at parking garage.  I saw 4 needles on the floors I looked at but there are likely more on the other floors.  Garage is at 720 Harrison Ave. Stairwell is located at the back of the garage along East Brookline Street.",
     "requested_datetime": "2026-12-18T23:29:16Z",
     "address": "720 Harrison Ave, South End, MA 02118",
@@ -691406,14 +691550,6 @@
     "lat": 42.3318821,
     "long": -71.07629925,
     "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00425521/photos.jpg"
-  },
-  {
-    "description": "In alleyway between 75 Burbank Street and Moreville house parking lot, dozens of needles seem to have been dumped on the ground. ",
-    "requested_datetime": "2026-12-17T16:03:16Z",
-    "address": "75 Burbank St 102, Fenway, MA 02115",
-    "lat": 42.344703,
-    "long": -71.089119,
-    "media_url": "https://boston2-production.spotmobile.net/photos/i3yt1en36imtofxymicvl8f8fpcw.jpg"
   },
   {
     "description": "",
