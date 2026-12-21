@@ -691281,11 +691281,171 @@
   },
   {
     "description": "",
+    "requested_datetime": "2026-12-20T20:41:40Z",
+    "address": "92 Saint Botolph St, Back Bay, MA 02116",
+    "lat": 42.344991,
+    "long": -71.080371,
+    "media_url": ""
+  },
+  {
+    "description": "Needle pickup requested— may be obscured by parked cars",
+    "requested_datetime": "2026-12-20T21:29:58Z",
+    "address": "Harrison Ave & Private Alley No. 7216",
+    "lat": 42.33616272,
+    "long": -71.07353737,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00427369/photos.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-20T20:52:43Z",
+    "address": "4 E Springfield St, South End, MA 02118",
+    "lat": 42.33671506,
+    "long": -71.07592585,
+    "media_url": "https://boston2-production.spotmobile.net/photos/wo9ipk2gcav9ssfz42yykm2hzov0.jpg"
+  },
+  {
+    "description": "needle on the ground. Pelham street against Foodies building",
+    "requested_datetime": "2026-12-20T20:29:45Z",
+    "address": "Pelham St & Pelham Ter",
+    "lat": 42.3411792,
+    "long": -71.07112795,
+    "media_url": "https://boston2-production.spotmobile.net/photos/d9tsf5ncx9qveqsqyul2me3inlm9.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-20T20:35:15Z",
+    "address": "1010 Harrison Ave, Roxbury, MA 02119",
+    "lat": 42.330978,
+    "long": -71.080137,
+    "media_url": ""
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-20T18:48:47Z",
+    "address": "Columbus Ave & Seaver St & Walnut Ave",
+    "lat": 42.31311778,
+    "long": -71.09511128,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00427218/photos.jpg"
+  },
+  {
+    "description": "Needles at bus stop",
+    "requested_datetime": "2026-12-20T18:56:39Z",
+    "address": "Albany St & Massachusetts Ave",
+    "lat": 42.33369667,
+    "long": -71.07366117,
+    "media_url": "https://boston2-production.spotmobile.net/photos/gpirwuem3zmwchkkadgviugf7xxh.jpg"
+  },
+  {
+    "description": "Safe injection kit containing three syringes alongside 0 Worcester Square in the tree pit.",
+    "requested_datetime": "2026-12-20T18:50:24Z",
+    "address": "1672 Washington St 301, South End, MA 02118",
+    "lat": 42.33732357,
+    "long": -71.07527045,
+    "media_url": "https://boston2-production.spotmobile.net/photos/aru6q8jqitae81tlec5igohlckw9.jpg"
+  },
+  {
+    "description": "Remove junkies from chin park they are harassing people! Stop ignoring us!!",
+    "requested_datetime": "2026-12-20T16:12:49Z",
+    "address": "118-120 Kingston St, Chinatown, MA 02111",
+    "lat": 42.35195298,
+    "long": -71.05895463,
+    "media_url": "https://boston2-production.spotmobile.net/photos/gt22xbpv915mq08qleb4dwhtoai7.jpg"
+  },
+  {
+    "description": "In parking spot",
+    "requested_datetime": "2026-12-20T16:14:04Z",
+    "address": "Massachusetts Ave & Parmelee St",
+    "lat": 42.33608833,
+    "long": -71.0764305,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00427080/photos.jpg"
+  },
+  {
+    "description": "Two people camping in Little League dugout at Peters’ Park. ",
+    "requested_datetime": "2026-12-20T16:33:35Z",
+    "address": "230 Shawmut Ave, South End, MA 02118",
+    "lat": 42.34325833,
+    "long": -71.06677217,
+    "media_url": "https://boston2-production.spotmobile.net/photos/oxthkbmossjoea0oj4dnhtxpj507.jpg"
+  },
+  {
+    "description": "At corner by trash can Peabody square ",
+    "requested_datetime": "2026-12-20T15:32:51Z",
+    "address": "Ashmont St & Dorchester Ave",
+    "lat": 42.28566167,
+    "long": -71.06432217,
+    "media_url": "https://boston2-production.spotmobile.net/photos/zj2rzpszpby0fltfdse0hvytg4jm.jpg"
+  },
+  {
+    "description": "Needles at Lenox and Washington - is no one working today to pick this up?",
+    "requested_datetime": "2026-12-20T15:03:24Z",
+    "address": "E Lenox St & Lenox St & Washington St",
+    "lat": 42.335125,
+    "long": -71.0785305,
+    "media_url": "https://boston2-production.spotmobile.net/photos/io5s7znp7pbnbpjkl1puh0lrphbi.jpg"
+  },
+  {
+    "description": "pile of needles on the sidewalk near Tamworth Street",
+    "requested_datetime": "2026-12-20T14:40:58Z",
+    "address": "Lagrange St & Tamworth St",
+    "lat": 42.35181021,
+    "long": -71.0642568,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00427010/photos.jpg"
+  },
+  {
+    "description": "2 needles rear of school bus depot Reed st just past garage door  1st lightpost ",
+    "requested_datetime": "2026-12-20T14:29:20Z",
+    "address": "41 Thorndike St, Roxbury, MA 02118",
+    "lat": 42.33310154,
+    "long": -71.07914574,
+    "media_url": "https://boston2-production.spotmobile.net/photos/hl611vt7mp9l7lh2l48ykzqnqa5h.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-20T14:20:01Z",
+    "address": "11-17 E Concord St, South End, MA 02118",
+    "lat": 42.3376533,
+    "long": -71.07470132,
+    "media_url": "https://boston2-production.spotmobile.net/photos/y6eprvvouig1jewpi4gzn8opfogi.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2026-12-20T14:15:32Z",
+    "address": "82-86 W Concord St, South End, MA 02118",
+    "lat": 42.33850168,
+    "long": -71.0756617,
+    "media_url": "https://boston2-production.spotmobile.net/photos/cgy5z6b377blhsztpj8wu56ape3d.jpg"
+  },
+  {
+    "description": "Needle behind clothing recycling bin in front of ARL on Chandler",
+    "requested_datetime": "2026-12-20T13:27:06Z",
+    "address": "79 Berkeley St, South End, MA 02116",
+    "lat": 42.34687924,
+    "long": -71.07025204,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00426941/photos.jpg"
+  },
+  {
+    "description": "Several needles in front of 31-33 Lenox Street",
+    "requested_datetime": "2026-12-20T13:28:24Z",
+    "address": "29 Lenox St 33, Roxbury, MA 02118",
+    "lat": 42.3356415,
+    "long": -71.079443,
+    "media_url": ""
+  },
+  {
+    "description": "",
     "requested_datetime": "2026-12-20T00:26:31Z",
     "address": "301 Washington St, Brighton, MA 02135",
     "lat": 42.349401,
     "long": -71.1505485,
     "media_url": ""
+  },
+  {
+    "description": "Needle pickup please",
+    "requested_datetime": "2026-12-20T03:27:25Z",
+    "address": "Sherwin St & Thorndike St",
+    "lat": 42.3338114,
+    "long": -71.07932822,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00426899/photos.jpg"
   },
   {
     "description": "Needle",
