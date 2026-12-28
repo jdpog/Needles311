@@ -691280,12 +691280,132 @@
     "media_url": ""
   },
   {
+    "description": "Syringe at North side of Mass Pike pedestrian overpass in Allston",
+    "requested_datetime": "2026-12-28T00:33:37Z",
+    "address": "328-334 Lincoln St, Allston, MA 02134",
+    "lat": 42.35674498,
+    "long": -71.1318934,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00433170/photos.jpg"
+  },
+  {
+    "description": "Syringes. ",
+    "requested_datetime": "2026-12-27T19:19:45Z",
+    "address": "E Lenox St & Reed St",
+    "lat": 42.33393307,
+    "long": -71.07741304,
+    "media_url": ""
+  },
+  {
+    "description": "Needles outside portapotty next to Flour",
+    "requested_datetime": "2026-12-27T20:43:42Z",
+    "address": "Haven St & Rutland St",
+    "lat": 42.33864161,
+    "long": -71.07469344,
+    "media_url": "https://boston2-production.spotmobile.net/photos/hmr5zbdzn7pq4u9jqomg4niozx98.jpg"
+  },
+  {
+    "description": "Biohazard on marine park near benches. They are not needles, but vials filled with bio hazardous pink fluid.",
+    "requested_datetime": "2026-12-27T18:47:51Z",
+    "address": "Farragut Rd & William J Day Blvd",
+    "lat": 42.33289296,
+    "long": -71.02446986,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00432941/photos.jpg"
+  },
+  {
+    "description": "Near plot V18, 1 needle needs pickup ",
+    "requested_datetime": "2026-12-27T18:21:54Z",
+    "address": "Park Dr",
+    "lat": 42.34471009,
+    "long": -71.09281594,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ob7j6jcd67aesr5iy7de8fx2ud7a.jpg"
+  },
+  {
+    "description": "Needle pickup plot M11 at the end of row m on the right hand side , first plot down ",
+    "requested_datetime": "2026-12-27T16:41:23Z",
+    "address": "Park Dr & Peterborough St",
+    "lat": 42.34475001,
+    "long": -71.09429207,
+    "media_url": "https://boston2-production.spotmobile.net/photos/rlk5wi3x58m5c51301i0q0pdh869.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-27T14:30:37Z",
+    "address": "Nashua St & Lomasney Way, West End, MA 02114",
+    "lat": 42.365529,
+    "long": -71.0646615,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-27T19:07:13Z",
+    "address": "8 Coventry St, Roxbury, MA 02120",
+    "lat": 42.336855,
+    "long": -71.0858655,
+    "media_url": ""
+  },
+  {
+    "description": "Needles on the street ",
+    "requested_datetime": "2026-12-27T18:56:37Z",
+    "address": "13 Worcester St 2, South End, MA 02118",
+    "lat": 42.33793441,
+    "long": -71.07596546,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00432951/photos.jpg"
+  },
+  {
+    "description": "Syringes ",
+    "requested_datetime": "2026-12-27T16:15:48Z",
+    "address": "702 Massachusetts Ave, South End, MA 02118",
+    "lat": 42.33507613,
+    "long": -71.07487265,
+    "media_url": ""
+  },
+  {
+    "description": "Needle on berkeley street across street from jj foleys",
+    "requested_datetime": "2026-12-27T17:57:59Z",
+    "address": "E Berkeley St & Fay St",
+    "lat": 42.343805,
+    "long": -71.06539507,
+    "media_url": "https://boston2-production.spotmobile.net/photos/oo36xr3ct3ruuxlgr7wdkdob77sc.jpg"
+  },
+  {
+    "description": "Needle in front of 557/561 boylston ",
+    "requested_datetime": "2026-12-27T15:03:57Z",
+    "address": "557 Boylston St, Back Bay, MA 02116",
+    "lat": 42.35061895,
+    "long": -71.07605556,
+    "media_url": "https://boston2-production.spotmobile.net/photos/tn1kemhsnkcszqdoviexsmkv0zsg.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-27T13:30:43Z",
+    "address": "20 Arboretum Rd, Jamaica Plain, MA 02131",
+    "lat": 42.29580957,
+    "long": -71.11968818,
+    "media_url": "https://boston2-production.spotmobile.net/photos/bwn3v4f4106qoooxpefzen9shs7l.jpg"
+  },
+  {
+    "description": "Needles on garden perimeter ",
+    "requested_datetime": "2026-12-27T12:04:37Z",
+    "address": "20 Park Dr, Fenway, MA 02215",
+    "lat": 42.34627298,
+    "long": -71.09266377,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00432668/photos.jpg"
+  },
+  {
     "description": "Needles on the ground",
     "requested_datetime": "2026-12-27T00:03:41Z",
     "address": "102 Union Park St, South End, MA 02118",
     "lat": 42.34005213,
     "long": -71.06677557,
     "media_url": "https://boston2-production.spotmobile.net/photos/l85dglvioo5dy6czq0hmdida18rx.jpg"
+  },
+  {
+    "description": "Next to path in debris washed up from water ",
+    "requested_datetime": "2026-12-26T21:12:54Z",
+    "address": "Border St & Sumner St",
+    "lat": 42.36977809,
+    "long": -71.04410041,
+    "media_url": ""
   },
   {
     "description": "Needle on the ground near BU sailing pavilion ",
@@ -691310,14 +691430,6 @@
     "lat": 42.3459044,
     "long": -71.09163615,
     "media_url": "https://boston2-production.spotmobile.net/photos/iri99rrf7h2pbubhaoyerm21po0v.jpg"
-  },
-  {
-    "description": "Next to path in debris washed up from water ",
-    "requested_datetime": "2026-12-26T21:12:54Z",
-    "address": "Border St & Sumner St",
-    "lat": 42.36977809,
-    "long": -71.04410041,
-    "media_url": ""
   },
   {
     "description": "Needles and drug paraphernalia ",
