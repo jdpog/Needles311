@@ -691280,12 +691280,52 @@
     "media_url": ""
   },
   {
+    "description": "Dirty needle 33 Gainsborough St",
+    "requested_datetime": "2026-12-28T20:00:35Z",
+    "address": "Public Alley No. 821 & Public Alley No. 822",
+    "lat": 42.3412515,
+    "long": -71.0859081,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00433899/photos.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-28T17:24:56Z",
+    "address": "9 Williams St, Roxbury, MA 02119",
+    "lat": 42.332283,
+    "long": -71.081802,
+    "media_url": "https://boston2-production.spotmobile.net/photos/prodg450r4ewvo5i9i42eyoclz6f.jpg"
+  },
+  {
+    "description": "Biohazard on marine park near benches. They are not needles, but vials filled with bio hazardous pink fluid.",
+    "requested_datetime": "2026-12-27T18:47:51Z",
+    "address": "Farragut Rd & William J Day Blvd",
+    "lat": 42.33289296,
+    "long": -71.02446986,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00432941/photos.jpg"
+  },
+  {
+    "description": "A lot of needles and needles caps. As well as needle and wound packages.",
+    "requested_datetime": "2026-12-28T05:29:31Z",
+    "address": "11 Newcomb St, Boston, MA 02118",
+    "lat": 42.33406105,
+    "long": -71.07837707,
+    "media_url": "https://boston2-production.spotmobile.net/photos/saeskcqutvfotmfdjzoeqy2hkeeq.jpg"
+  },
+  {
     "description": "Syringe at North side of Mass Pike pedestrian overpass in Allston",
     "requested_datetime": "2026-12-28T00:33:37Z",
     "address": "328-334 Lincoln St, Allston, MA 02134",
     "lat": 42.35674498,
     "long": -71.1318934,
     "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00433170/photos.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-28T03:15:18Z",
+    "address": "Massachusetts Ave & Harrison Ave, Roxbury, MA 02118",
+    "lat": 42.334947,
+    "long": -71.0751555,
+    "media_url": ""
   },
   {
     "description": "Syringes. ",
@@ -691302,14 +691342,6 @@
     "lat": 42.33864161,
     "long": -71.07469344,
     "media_url": "https://boston2-production.spotmobile.net/photos/hmr5zbdzn7pq4u9jqomg4niozx98.jpg"
-  },
-  {
-    "description": "Biohazard on marine park near benches. They are not needles, but vials filled with bio hazardous pink fluid.",
-    "requested_datetime": "2026-12-27T18:47:51Z",
-    "address": "Farragut Rd & William J Day Blvd",
-    "lat": 42.33289296,
-    "long": -71.02446986,
-    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00432941/photos.jpg"
   },
   {
     "description": "Near plot V18, 1 needle needs pickup ",
