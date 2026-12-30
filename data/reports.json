@@ -691280,6 +691280,166 @@
     "media_url": ""
   },
   {
+    "description": "Needle 24 Montgomery ",
+    "requested_datetime": "2026-12-30T00:14:50Z",
+    "address": "28 Montgomery St 1B, South End, MA 02116",
+    "lat": 42.34369968,
+    "long": -71.07295938,
+    "media_url": "https://boston2-production.spotmobile.net/photos/w9isawqkto7hqsbbbov5iaisa2y4.jpg"
+  },
+  {
+    "description": "Needle in the street",
+    "requested_datetime": "2026-12-29T21:51:31Z",
+    "address": "468 Shawmut Ave 1, South End, MA 02118",
+    "lat": 42.33865833,
+    "long": -71.0758055,
+    "media_url": "https://boston2-production.spotmobile.net/photos/gh9ekd3bjcdfccdduiras3lnoo4r.jpg"
+  },
+  {
+    "description": "On sidewalk ",
+    "requested_datetime": "2026-12-29T21:38:20Z",
+    "address": "Broadway",
+    "lat": 42.34353344,
+    "long": -71.05797138,
+    "media_url": "https://boston2-production.spotmobile.net/photos/n9vrtnsnh91r7p1hvdvc058k56io.jpg"
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-29T19:52:37Z",
+    "address": "51 E Concord St, South End, MA 02118",
+    "lat": 42.33685882,
+    "long": -71.0735541,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00435531/photos.jpg"
+  },
+  {
+    "description": "Needle on sidewalk ",
+    "requested_datetime": "2026-12-29T19:32:11Z",
+    "address": "379 Shawmut Ave, South End, MA 02118",
+    "lat": 42.34100333,
+    "long": -71.07244167,
+    "media_url": "https://boston2-production.spotmobile.net/photos/8pjbvrhu84lb39fkugvj551yi87p.jpg"
+  },
+  {
+    "description": "Needle clean up ",
+    "requested_datetime": "2026-12-29T19:10:22Z",
+    "address": "Ashmont St & Burt St & Ocean St",
+    "lat": 42.28522043,
+    "long": -71.06662746,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ae7j2x4r6cmbp0q2mzb1npe1wd90.jpg"
+  },
+  {
+    "description": "Needle in back of the alleyway",
+    "requested_datetime": "2026-12-29T17:54:58Z",
+    "address": "46 Cheney St, Roxbury, MA 02121",
+    "lat": 42.30902344,
+    "long": -71.08508279,
+    "media_url": "https://boston2-production.spotmobile.net/photos/2iz9uk6kjjmv25scxk6cfu3bs536.jpg"
+  },
+  {
+    "description": "needle pickup in alley behind 52 westland",
+    "requested_datetime": "2026-12-29T17:56:07Z",
+    "address": "52 Westland Ave, Fenway, MA 02115",
+    "lat": 42.34339292,
+    "long": -71.08832326,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ddh2044q8pos5n5038kljztcypq7.jpg"
+  },
+  {
+    "description": "needle outside zipcar spot",
+    "requested_datetime": "2026-12-29T17:52:25Z",
+    "address": "Public Alley No. 801 & Saint Stephen St",
+    "lat": 42.3430132,
+    "long": -71.086262,
+    "media_url": "https://boston2-production.spotmobile.net/photos/r1rbqmk2knkw6v5ef0q3qopkg865.jpg"
+  },
+  {
+    "description": "Used needles to pick up ",
+    "requested_datetime": "2026-12-29T17:41:07Z",
+    "address": "39-45 Stanhope St, Back Bay, MA 02116",
+    "lat": 42.34833335,
+    "long": -71.07363991,
+    "media_url": "https://boston2-production.spotmobile.net/photos/fxmt2rufmesycbg6vi9qdg7br6lb.jpg"
+  },
+  {
+    "description": "Needle around side of diner",
+    "requested_datetime": "2026-12-29T17:13:22Z",
+    "address": "1714 Washington St, South End, MA 02118",
+    "lat": 42.33685044,
+    "long": -71.076045,
+    "media_url": "https://boston2-production.spotmobile.net/photos/cxwf97x2p1pkdlm0a1c6278qvl8n.jpg"
+  },
+  {
+    "description": "Needle\nOn sidewalk by grad school of\nArts and sciences ",
+    "requested_datetime": "2026-12-29T15:43:39Z",
+    "address": "Commonwealth Ave & Cummington Mall",
+    "lat": 42.35003714,
+    "long": -71.10524795,
+    "media_url": "https://boston2-production.spotmobile.net/photos/p6eveptqx1017c03cffuxe13k6z8.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-29T15:18:16Z",
+    "address": "31 Lenox St, Roxbury, MA 02118",
+    "lat": 42.335685,
+    "long": -71.0793225,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-29T14:59:41Z",
+    "address": "70 S Bay Ave, South Boston, MA 02118",
+    "lat": 42.334083,
+    "long": -71.065746,
+    "media_url": ""
+  },
+  {
+    "description": "Needles on Foundry St under Traveler St bridge",
+    "requested_datetime": "2026-12-29T14:02:03Z",
+    "address": "Broadway & Foundry St",
+    "lat": 42.34345247,
+    "long": -71.05806472,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00434761/photos.jpg"
+  },
+  {
+    "description": "Needles ",
+    "requested_datetime": "2026-12-29T13:51:39Z",
+    "address": "731 Harrison Ave, South End, MA 02118",
+    "lat": 42.33783547,
+    "long": -71.07165264,
+    "media_url": "https://boston2-production.spotmobile.net/photos/8aqp54dgvf4wmwu0faq7x68mp7nd.jpg"
+  },
+  {
+    "description": "I just rolled my ankle on an airplane bottle while dodging discarded syringes on the sidewalk. ",
+    "requested_datetime": "2026-12-29T12:33:59Z",
+    "address": "71 E Concord St, South End, MA 02118",
+    "lat": 42.33621074,
+    "long": -71.07286507,
+    "media_url": ""
+  },
+  {
+    "description": "Needle in park",
+    "requested_datetime": "2026-12-29T12:11:32Z",
+    "address": "125 Union Park St, South End, MA 02118",
+    "lat": 42.33950452,
+    "long": -71.06540029,
+    "media_url": "https://boston2-production.spotmobile.net/photos/uo770ksq6frc4zl9d4yuy70joyju.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-29T11:23:42Z",
+    "address": "Warren Pl & Harrison Ave, Roxbury, MA 02119",
+    "lat": 42.327999,
+    "long": -71.082927,
+    "media_url": "https://boston2-production.spotmobile.net/photos/mfbcnta7rifzqpkhl95n8c1pca9q.jpg"
+  },
+  {
+    "description": "On ground on walkway between Bar Mezzana and Yellow Door Taqueria ",
+    "requested_datetime": "2026-12-29T02:50:22Z",
+    "address": "360 Harrison Ave, South End, MA 02118",
+    "lat": 42.34474458,
+    "long": -71.06345853,
+    "media_url": "https://boston2-production.spotmobile.net/photos/lr0xeque1crodu668dixp6ha4yah.jpg"
+  },
+  {
     "description": "Dirty needle 33 Gainsborough St",
     "requested_datetime": "2026-12-28T20:00:35Z",
     "address": "Public Alley No. 821 & Public Alley No. 822",
