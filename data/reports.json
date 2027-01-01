@@ -691280,6 +691280,182 @@
     "media_url": ""
   },
   {
+    "description": "needle",
+    "requested_datetime": "2026-12-31T21:01:55Z",
+    "address": "Dorchester Ave & Foundry St",
+    "lat": 42.34573549,
+    "long": -71.05580419,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438008/photos.jpg"
+  },
+  {
+    "description": "Needle in the base of the fountain. Uncapped at Chester Square Park. ",
+    "requested_datetime": "2026-12-31T21:52:33Z",
+    "address": "544P Massachusetts Ave, South End, MA 02118",
+    "lat": 42.33841004,
+    "long": -71.0789727,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438088/photos.jpg"
+  },
+  {
+    "description": "Hypodermic needle on the street in front of my driveway",
+    "requested_datetime": "2026-12-31T21:20:58Z",
+    "address": "140 Worcester St 1, South End, MA 02118",
+    "lat": 42.34092938,
+    "long": -71.07985528,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438035/photos.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-31T20:28:40Z",
+    "address": "66 Hudson St, Chinatown, MA 02111",
+    "lat": 42.349941,
+    "long": -71.0601075,
+    "media_url": "https://boston2-production.spotmobile.net/photos/51e4ev0d1a17zxw6oxueep25colj.jpg"
+  },
+  {
+    "description": "Syringe ",
+    "requested_datetime": "2026-12-31T19:59:35Z",
+    "address": "E Lenox St & Harrison Ave",
+    "lat": 42.33380196,
+    "long": -71.07725579,
+    "media_url": ""
+  },
+  {
+    "description": "Needle",
+    "requested_datetime": "2026-12-31T18:15:56Z",
+    "address": "Harrison Ave",
+    "lat": 42.32821099,
+    "long": -71.08277135,
+    "media_url": "https://boston2-production.spotmobile.net/photos/73ekyrn9wkfhf85ua1kxek1uk0ay.jpg"
+  },
+  {
+    "description": "Needle at jfk entry",
+    "requested_datetime": "2026-12-31T17:59:47Z",
+    "address": "Columbia Rd & Old Colony Ave",
+    "lat": 42.32136436,
+    "long": -71.05259214,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437731/photos.jpg"
+  },
+  {
+    "description": "Needles in street in front of house ",
+    "requested_datetime": "2026-12-31T17:16:54Z",
+    "address": "54 Piedmont St, Bay Village, MA 02116",
+    "lat": 42.34974669,
+    "long": -71.06931557,
+    "media_url": "https://boston2-production.spotmobile.net/photos/01tay5n4ep91ncxwdpe0tp9qqghc.jpg"
+  },
+  {
+    "description": "Used Needle on ground at corner of Causeway & Friend St. in front of the PNC front door, by street",
+    "requested_datetime": "2026-12-31T17:18:37Z",
+    "address": "280 Friend St, West End, MA 02114",
+    "lat": 42.364872,
+    "long": -71.061849,
+    "media_url": ""
+  },
+  {
+    "description": "",
+    "requested_datetime": "2026-12-31T16:42:17Z",
+    "address": "101-111 Causeway St, West End, MA 02114",
+    "lat": 42.364872,
+    "long": -71.061849,
+    "media_url": ""
+  },
+  {
+    "description": "Needles in the grass lot opposite 59 Moseley Street. I saw at least 3, could be more.",
+    "requested_datetime": "2026-12-31T16:26:26Z",
+    "address": "59 Moseley St, Dorchester, MA 02125",
+    "lat": 42.32073483,
+    "long": -71.05383944,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437557/photos.jpg"
+  },
+  {
+    "description": "Drug needles found on Brimmer Street across from the Advent School. Truly despicable in a neighborhood full of families and pets ",
+    "requested_datetime": "2026-12-31T15:44:30Z",
+    "address": "22 Brimmer St, Beacon Hill, MA 02108",
+    "lat": 42.35819327,
+    "long": -71.07175587,
+    "media_url": "https://boston2-production.spotmobile.net/photos/shydxmt0wdyxyqimejriuuuvdp0w.jpg"
+  },
+  {
+    "description": "Needle kit ",
+    "requested_datetime": "2026-12-31T15:25:46Z",
+    "address": "605 Massachusetts Ave, Roxbury, MA 02118",
+    "lat": 42.33702627,
+    "long": -71.07813068,
+    "media_url": "https://boston2-production.spotmobile.net/photos/kcm3i7erc8smqmx2zgw3j69t7ul9.jpg"
+  },
+  {
+    "description": "Dirty needle.  33 Gainsborough St.  ",
+    "requested_datetime": "2026-12-31T14:57:57Z",
+    "address": "30 Gainsborough St, Fenway, MA 02115",
+    "lat": 42.34097197,
+    "long": -71.08604158,
+    "media_url": "https://boston2-production.spotmobile.net/photos/f1duc3y7o313hi2am5e905rndvgv.jpg"
+  },
+  {
+    "description": "Needle on the steps of 25 E Springfield ",
+    "requested_datetime": "2026-12-31T14:30:31Z",
+    "address": "25 E Springfield St, South End, MA 02118",
+    "lat": 42.33628584,
+    "long": -71.07555158,
+    "media_url": "https://boston2-production.spotmobile.net/photos/17tskiaypbz2duufgbfkxgpmf0v4.jpg"
+  },
+  {
+    "description": "Needle and caps by tree near 84 Worcester st ",
+    "requested_datetime": "2026-12-31T13:55:07Z",
+    "address": "Ward Way & Worcester St",
+    "lat": 42.33953586,
+    "long": -71.07805031,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437315/photos.jpg"
+  },
+  {
+    "description": "Syringes on the ground in front of 22 Brimmer street by trees ",
+    "requested_datetime": "2026-12-31T13:21:37Z",
+    "address": "26-28 Brimmer St, Beacon Hill, MA 02108",
+    "lat": 42.35806084,
+    "long": -71.07175758,
+    "media_url": "https://boston2-production.spotmobile.net/photos/pcrb1h8irrahcps6vxrol2t89uvy.jpg"
+  },
+  {
+    "description": "N",
+    "requested_datetime": "2026-12-31T13:45:28Z",
+    "address": "21 Father Francis J Gilday St, South End, MA 02118",
+    "lat": 42.3374934,
+    "long": -71.07358775,
+    "media_url": "https://boston2-production.spotmobile.net/photos/rvrrevp7e5xofv86kdt4ksf60gl3.jpg"
+  },
+  {
+    "description": "Dozen or so needle caps (maybe needles too) Blackstone elementary school ",
+    "requested_datetime": "2026-12-31T13:20:36Z",
+    "address": "380 Shawmut Ave, South End, MA 02118",
+    "lat": 42.34086075,
+    "long": -71.07246834,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437266/photos.jpg"
+  },
+  {
+    "description": "In addition to last report just submitted additional hidden needle discovered under wood ",
+    "requested_datetime": "2026-12-31T13:23:38Z",
+    "address": "1461-1505 Washington St, South End, MA 02118",
+    "lat": 42.34087058,
+    "long": -71.07252799,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437268/photos.jpg"
+  },
+  {
+    "description": "Dirty needle",
+    "requested_datetime": "2026-12-31T12:52:26Z",
+    "address": "Public Alley No. 822 & Saint Botolph St",
+    "lat": 42.34104085,
+    "long": -71.08542498,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437254/photos.jpg"
+  },
+  {
+    "description": "Hello! I am requesting a single needle pick up in the Arboretum between W. Newton St. and Fallon Street",
+    "requested_datetime": "2026-12-31T02:16:22Z",
+    "address": "231 W Newton St, Back Bay, MA 02116",
+    "lat": 42.34446332,
+    "long": -71.07970335,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00437143/photos.jpg"
+  },
+  {
     "description": "Needle on dock, if walking towards ferry it is on right side just before hitting metal ramp ",
     "requested_datetime": "2026-12-30T21:26:20Z",
     "address": "East Pier Dr & Lewis St",
