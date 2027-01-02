@@ -691280,6 +691280,118 @@
     "media_url": ""
   },
   {
+    "description": "E Lenox st beside Rosie's place ",
+    "requested_datetime": "2027-01-01T22:13:35Z",
+    "address": "E Lenox St & Reed St",
+    "lat": 42.33391299,
+    "long": -71.07735101,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438795/photos.jpg"
+  },
+  {
+    "description": "2 plus needles on grass  in inlet of building",
+    "requested_datetime": "2027-01-01T21:34:32Z",
+    "address": "65 Bay St, Dorchester, MA 02125",
+    "lat": 42.31059896,
+    "long": -71.05440564,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438756/photos.jpg"
+  },
+  {
+    "description": "needles on ground",
+    "requested_datetime": "2027-01-01T19:08:18Z",
+    "address": "101 Cambridge St, Downtown, MA 02114",
+    "lat": 42.36119155,
+    "long": -71.06171136,
+    "media_url": "https://boston2-production.spotmobile.net/photos/ygs4gnqfh6brnrm21dbuquucdwdb.jpg"
+  },
+  {
+    "description": "Single syringe in leaves",
+    "requested_datetime": "2027-01-01T18:16:56Z",
+    "address": "57-59 Boylston St, Jamaica Plain, MA 02130",
+    "lat": 42.3173819,
+    "long": -71.10702328,
+    "media_url": "https://boston2-production.spotmobile.net/photos/y95xviy6lqkostddmma51ysyl9ti.jpg"
+  },
+  {
+    "description": "Needle ",
+    "requested_datetime": "2027-01-01T17:58:43Z",
+    "address": "45 W Newton St 1, South End, MA 02118",
+    "lat": 42.33940473,
+    "long": -71.0746211,
+    "media_url": "https://boston2-production.spotmobile.net/photos/4565kr5qnuaje684fv6tzw8cu0lh.jpg"
+  },
+  {
+    "description": "There’s a needle on the sidewalk on Shawmut Avenue between West Newton and Rutland. If you’re walking towards Rutland, it is on the right hand side, Walk.  ￼Thx",
+    "requested_datetime": "2027-01-01T18:05:10Z",
+    "address": "Haven St & Shawmut Ave",
+    "lat": 42.33942085,
+    "long": -71.07499499,
+    "media_url": ""
+  },
+  {
+    "description": "Needle on the sidewalk at the corner of West Newton St and Shawmut Avenue in the South End.",
+    "requested_datetime": "2027-01-01T18:17:33Z",
+    "address": "437 Shawmut Ave 2, South End, MA 02118",
+    "lat": 42.33966364,
+    "long": -71.07475248,
+    "media_url": "https://boston2-production.spotmobile.net/photos/8ql6jlcmw9jbg4lzbqkne3y4lw6p.jpg"
+  },
+  {
+    "description": "Needles and debris are in the round house building next to the Riverway",
+    "requested_datetime": "2027-01-01T17:25:03Z",
+    "address": "Riverway & Short St",
+    "lat": 42.34164167,
+    "long": -71.10765,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438528/photos.jpg"
+  },
+  {
+    "description": "Two needles on the Esplanade pathway",
+    "requested_datetime": "2027-01-01T15:19:19Z",
+    "address": "Back St & Fairfield St",
+    "lat": 42.35380315,
+    "long": -71.08451048,
+    "media_url": "https://boston2-production.spotmobile.net/photos/rmqaf74nuyv9y4fcyoudv7v683hm.jpg"
+  },
+  {
+    "description": "",
+    "requested_datetime": "2027-01-01T16:06:03Z",
+    "address": "99-111 Sumner St, East Boston, MA 02128",
+    "lat": 42.369822,
+    "long": -71.0424405,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438486/photos.jpg"
+  },
+  {
+    "description": "40 e Springfield \n",
+    "requested_datetime": "2027-01-01T15:55:31Z",
+    "address": "40 E Springfield St 1-2, South End, MA 02118",
+    "lat": 42.3360847,
+    "long": -71.0749578,
+    "media_url": "https://boston2-production.spotmobile.net/photos/rc0yf0h8tby1z2cbup1uiesb578k.jpg"
+  },
+  {
+    "description": "Needle. Pick up needed.",
+    "requested_datetime": "2027-01-01T14:58:19Z",
+    "address": "Humboldt Ave & Seaver St",
+    "lat": 42.30938333,
+    "long": -71.09232217,
+    "media_url": "https://boston2-production.spotmobile.net/tickets/BCS-00438440/photos.jpg"
+  },
+  {
+    "description": "Used needle on ground ",
+    "requested_datetime": "2027-01-01T14:58:21Z",
+    "address": "223 Columbus Ave, Back Bay, MA 02116",
+    "lat": 42.34816987,
+    "long": -71.07290575,
+    "media_url": "https://boston2-production.spotmobile.net/photos/pd0i48073llxlv10bs8sodcwxsgg.jpg"
+  },
+  {
+    "description": "Needle pickup",
+    "requested_datetime": "2027-01-01T06:51:11Z",
+    "address": "395-397 Massachusetts Ave, Roxbury, MA 02118",
+    "lat": 42.34112792,
+    "long": -71.08349159,
+    "media_url": "https://boston2-production.spotmobile.net/photos/gf56getgnet60ufh5vkklajcadf2.jpg"
+  },
+  {
     "description": "needle",
     "requested_datetime": "2026-12-31T21:01:55Z",
     "address": "Dorchester Ave & Foundry St",
